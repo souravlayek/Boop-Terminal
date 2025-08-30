@@ -1,0 +1,69 @@
+# Binaries for programs and plugins
+*.exe
+*.so
+*.dll
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# Test files
+_test/
+_test.go
+
+# Object files
+*.o
+
+# Directories for temporary files
+tmp/
+logs/
+
+# Directories for generated files
+gen/
+generated/
+vendor/
+
+# Logs
+*.log
+*.out
+*.err
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and editors
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Env files
+.env
+.env.test
+
+# Gopath pkg directories
+Gopkg.lock
+Godeps/
+vendor/
+
+# Miscellaneous
+*.pem
+*.key
+*.crt
+*.csr
+*.pub
+tmp/
